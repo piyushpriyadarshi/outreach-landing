@@ -1,0 +1,30 @@
+name: STAGE CI CD Pipeline
+on:
+  push:
+    branches:
+      - bug-fix # replace this with the branch you want to deploy from
+jobs:
+  Build-and-Deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+      - name: Install and Build
+        run: |
+          set -e
+          npm install
+          npm run build
+          npm run generate-sitemap
+          npm run generate-static
+      - name: Deploy to BunnyCDN
+        uses: ayeressian/bunnycdn-storage-deploy@v2.0.2
+        with:
+          source: "dist" # for create-react-app, the output directory is "build"
+          storageZoneName: "${{ secrets.STG_STORAGE_NAME }}"
+          storagePassword: "${{ secrets.STG_STORAGE_PASSWORD }}"
+          storageEndpoint: "${{ secrets.STG_STORAGEENDPOINT }}"
+          accessKey: "${{ secrets.STG_ACCOUNT_API_KEY }}"
+          pullZoneId: "${{ secrets.STG_PULL_ZONE_ID }}"
+          upload: "true"
+          remove: "true"
+          purgePullZone: "true"
