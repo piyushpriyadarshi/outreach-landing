@@ -1,0 +1,23 @@
+{
+  "studies": [
+    {
+      "id": "techcorp-hiring-transformation",
+      "title": "How TechCorp Transformed Their Hiring Process",
+      "slug": "techcorp-hiring-transformation",
+      "company": "TechCorp",
+      "industry": "Software Development",
+      "challenge": "TechCorp was struggling with a lengthy hiring process...",
+      "solution": "By implementing EasyHyre's technical assessment platform...",
+      "results": {
+        "timeToHire": "Reduced by 50%",
+        "candidateQuality": "Improved by 35%",
+        "hiringManagerSatisfaction": "Increased to 95%"
+      },
+      "testimonial": {
+        "quote": "EasyHyre has completely transformed how we evaluate technical candidates...",
+        "author": "John Smith",
+        "position": "VP of Engineering"
+      }
+    }
+  ]
+}
