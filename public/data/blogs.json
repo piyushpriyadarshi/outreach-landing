@@ -1,0 +1,37 @@
+{
+  "posts": [
+    {
+      "id": "getting-started-with-technical-assessments",
+      "title": "Getting Started with Technical Assessments",
+      "slug": "getting-started-with-technical-assessments",
+      "author": "Sarah Chen",
+      "date": "2024-03-14",
+      "summary": "Learn how to set up and run effective technical assessments for your engineering candidates.",
+      "content": "Technical assessments are a crucial part of the engineering hiring process. This comprehensive guide will help you understand how to create, administer, and evaluate technical assessments effectively.\n\nWe'll cover best practices, common pitfalls to avoid, and how to ensure a fair evaluation process for all candidates.",
+      "tags": ["hiring", "technical-assessment", "engineering"],
+      "readTime": "5 min"
+    },
+    {
+      "id": "building-inclusive-engineering-teams",
+      "title": "Building Inclusive Engineering Teams Through Better Hiring",
+      "slug": "building-inclusive-engineering-teams",
+      "author": "Michael Rodriguez",
+      "date": "2024-03-12",
+      "summary": "Discover strategies for creating diverse and inclusive engineering teams through improved hiring practices.",
+      "content": "Diversity and inclusion in engineering teams isn't just about meeting quotas—it's about building better products and fostering innovation through diverse perspectives.\n\nIn this article, we explore practical strategies for removing bias from your hiring process and creating an inclusive environment that attracts diverse talent.",
+      "tags": ["diversity", "inclusion", "team-building"],
+      "readTime": "7 min"
+    },
+    {
+      "id": "remote-technical-interviews",
+      "title": "Best Practices for Remote Technical Interviews",
+      "slug": "remote-technical-interviews",
+      "author": "Priya Patel",
+      "date": "2024-03-10",
+      "summary": "Master the art of conducting effective remote technical interviews and assessments.",
+      "content": "Remote technical interviews present unique challenges and opportunities. Learn how to leverage technology and structured processes to evaluate candidates effectively in a remote setting.\n\nWe'll share tips for creating an engaging candidate experience and ensuring fair evaluation across distributed teams.",
+      "tags": ["remote-work", "interviews", "best-practices"],
+      "readTime": "6 min"
+    }
+  ]
+}
