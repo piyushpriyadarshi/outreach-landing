@@ -1,0 +1,15 @@
+{
+  "posts": [
+    {
+      "id": "getting-started-with-technical-assessments",
+      "title": "Getting Started with Technical Assessments",
+      "slug": "getting-started-with-technical-assessments",
+      "author": "Sarah Chen",
+      "date": "2024-03-14",
+      "summary": "Learn how to set up and run effective technical assessments for your engineering candidates.",
+      "content": "Technical assessments are a crucial part of the engineering hiring process...",
+      "tags": ["hiring", "technical-assessment", "engineering"],
+      "readTime": "5 min"
+    }
+  ]
+}
